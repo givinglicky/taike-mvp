@@ -1,0 +1,27 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Flutter related
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+taike_app/build/
+
+# IDE related
+.vscode/
+.idea/
+*.iml
+*.iws
+
+# Sensitive data
+*.db
+!chat.db.example

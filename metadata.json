@@ -1,0 +1,7 @@
+{
+  "name": "台客 mvp",
+  "description": "做最小 mvp版  可以 與 server  通訊後 ,再往外擴充!",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

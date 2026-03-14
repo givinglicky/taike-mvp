@@ -1,0 +1,27 @@
+openapi: 3.0.0
+info:
+  title: TaiKe App API Spec
+  version: 1.0.0
+  description: 規格驅動開發 - 台客-MVP API 定義
+
+paths:
+  /api/messages:
+    get:
+      summary: 獲取歷史訊息
+      responses:
+        '200':
+          description: OK
+  /api/memories:
+    get:
+      summary: 獲取長期記憶
+    post:
+      summary: 儲存新的記憶
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                category: {type: string}
+                content: {type: string}
+                importance: {type: integer}
